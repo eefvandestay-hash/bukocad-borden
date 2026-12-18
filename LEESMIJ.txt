@@ -1,0 +1,40 @@
+BUKO chauffeursapp – losstaande demo
+====================================
+
+Dit is een klikbaar prototype van de nieuwe chauffeursapp (vervanger LogiApp).
+Het draait volledig in een webbrowser. Er is geen Claude-account, geen
+installatie en geen internetverbinding nodig. Alle gegevens zijn fictief en
+blijven op het apparaat van de tester (in de browser).
+
+STARTEN
+-------
+1. Op een pc of laptop: pak de zip uit en dubbelklik op index.html.
+   Werkt in Chrome, Edge en Firefox.
+2. Op de tablet (Samsung Galaxy Tab S10 FE) of een telefoon – aanbevolen:
+   zet de uitgepakte map op een webserver, SharePoint-site of intranet en
+   open het adres in Chrome. Kies daarna in het Chrome-menu
+   "Toevoegen aan startscherm" of "App installeren". De demo opent dan
+   schermvullend als app en werkt daarna ook zonder internet.
+   (Een gratis optie om snel te delen: de map uploaden naar bijvoorbeeld
+   Netlify Drop of GitHub Pages – overleg eerst met ICT.)
+
+GEBRUIK
+-------
+- In het startmenu kies je Telefoon, Tablet liggend of Tablet staand.
+- Met het lipje halverwege de linkerkant ga je altijd terug naar het startmenu.
+- "Demogegevens wissen" zet de demo terug naar het begin (ook de
+  wisknop in het stopoverzicht doet dit).
+- "Direct naar een scherm" toont alle schermen, ook de varianten en
+  oudere ontwerpen.
+
+GOED OM TE WETEN
+----------------
+- Datum in de demo is vast: donderdag 10-12-2026 (rit 6640).
+- Inloggen (ook Entra ID) is gesimuleerd; elke invoer wordt geaccepteerd.
+- Foto's maken gebruikt de camera van het apparaat; foto's worden
+  verkleind en alleen lokaal bewaard.
+- Pushberichten en WhatsApp-meldingen worden niet echt verstuurd; je ziet
+  een voorbeeld van wat de opdrachtgever zou ontvangen.
+- De kaartweergave (satellietbeeld) en "Navigeren" hebben internet nodig.
+
+Bouwversie: zie het bestand sw.js (CACHE-naam).
